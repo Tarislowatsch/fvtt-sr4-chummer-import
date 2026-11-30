@@ -1,4 +1,4 @@
-# Shadowrun 4e – Chummer Import
+# Shadowrun 4e - Chummer Import
 
 Foundry VTT module that imports Chummer data files and character exports into the [Shadowrun 4th Edition system](https://github.com/Tarislowatsch/Shadowrun4-FoundryVTT).
 

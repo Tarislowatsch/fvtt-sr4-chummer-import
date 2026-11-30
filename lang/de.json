@@ -1,7 +1,7 @@
 {
   "sr4-chummer-import": {
-    "apiIncomplete": "Shadowrun 4e – Chummer Import braucht Funktionen, die die System-API {found} nicht bereitstellt: {missing}. Aktualisiere das Shadowrun-4e-System. Der Importer bleibt inaktiv.",
-    "apiUnsupported": "Shadowrun 4e – Chummer Import braucht das Shadowrun-4e-System mit System-API {required} oder einer neueren 1.x-Version (gefunden: {found}). Der Importer bleibt inaktiv.",
+    "apiIncomplete": "Shadowrun 4e - Chummer Import braucht Funktionen, die die System-API {found} nicht bereitstellt: {missing}. Aktualisiere das Shadowrun-4e-System. Der Importer bleibt inaktiv.",
+    "apiUnsupported": "Shadowrun 4e - Chummer Import braucht das Shadowrun-4e-System mit System-API {required} oder einer neueren 1.x-Version (gefunden: {found}). Der Importer bleibt inaktiv.",
     "characterImporter": {
       "button": "Charakter importieren",
       "createError": "Actor konnte nicht erstellt werden: {error}",
