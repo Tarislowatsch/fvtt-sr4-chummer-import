@@ -11,6 +11,10 @@ The module reads Chummer's XML and hands the data to the system through its vers
 
 The system importer hides its own buttons while this module is active. The data sources you enabled in the system importer are taken over once.
 
+## Installation
+
+Install the module from its [Foundry VTT package page](https://foundryvtt.com/packages/sr4-chummer-import) or search for "Chummer Import" in Foundry's module browser.
+
 ## Requirements
 
 - Foundry VTT 14
