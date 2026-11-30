@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env
+package-lock.json
+module.json
+tests/helpers/system-api-mock.js
+**/*.hbs
+reports/
+.stryker-tmp/
