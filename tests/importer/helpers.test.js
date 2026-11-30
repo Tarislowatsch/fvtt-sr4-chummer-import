@@ -342,8 +342,8 @@ describe('isYes', () => {
 
 describe('mappedName', () => {
   it('uses the trimmed record name when present', () => {
-    expect(mappedName({ name: '  Ares Predator  ' }, 'Unnamed')).toBe(
-      'Ares Predator'
+    expect(mappedName({ name: '  Test Pistol  ' }, 'Unnamed')).toBe(
+      'Test Pistol'
     );
   });
 

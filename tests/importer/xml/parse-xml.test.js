@@ -4,11 +4,8 @@ import { node } from '../../helpers/xml-node.js';
 
 describe('elementToRecord', () => {
   it('reads leaf children as strings', () => {
-    const el = node('weapon', [
-      node('name', 'Ares Predator'),
-      node('ap', '-1'),
-    ]);
-    expect(elementToRecord(el)).toEqual({ name: 'Ares Predator', ap: '-1' });
+    const el = node('weapon', [node('name', 'Test Pistol'), node('ap', '-1')]);
+    expect(elementToRecord(el)).toEqual({ name: 'Test Pistol', ap: '-1' });
   });
 
   it('reads repeated same-tag children as an array', () => {

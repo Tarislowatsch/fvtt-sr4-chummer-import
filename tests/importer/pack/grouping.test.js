@@ -24,7 +24,7 @@ describe('buildImportGroups', () => {
       weapon: [
         weapon('Test Pistol', 'Heavy Pistols'),
         weapon('Test Holdout', 'Holdouts'),
-        weapon('Test Colt', 'Heavy Pistols', 'AR'),
+        weapon('Test Revolver', 'Heavy Pistols', 'AR'),
       ],
     });
 
@@ -78,7 +78,7 @@ describe('buildImportGroups', () => {
     const groups = buildImportGroups({
       weapon: [
         weapon('Test Pistol', 'Heavy Pistols'),
-        weapon('Test Colt', 'Heavy Pistols', 'AR'),
+        weapon('Test Revolver', 'Heavy Pistols', 'AR'),
       ],
       armor: [{ name: 'Test Vest', source: 'SR4' }],
     });

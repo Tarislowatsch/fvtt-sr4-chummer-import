@@ -171,8 +171,8 @@ describe('metatypeLookupNames', () => {
   it.each([
     {
       label: 'prefers the metavariant over the base metatype',
-      character: { metatype: 'Elf', metavariant: 'Night One' },
-      expected: ['Night One', 'Elf'],
+      character: { metatype: 'Elf', metavariant: 'Test Metavariant' },
+      expected: ['Test Metavariant', 'Elf'],
     },
     {
       label: 'tries the English export name before the localized one',

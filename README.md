@@ -16,6 +16,12 @@ The system importer hides its own buttons while this module is active. The data 
 - Foundry VTT 14
 - Shadowrun 4e system 1.31.0 or newer (system API 1.0.0 or a newer 1.x version)
 
+## No game content included
+
+This module contains no rules, items or other content from Shadowrun publications. It only reads files you provide, such as the data files of your own Chummer installation or your character exports.
+
+Shadowrun is a trademark of The Topps Company, Inc. This module is not affiliated with or endorsed by The Topps Company, Catalyst Game Labs or the Chummer project.
+
 ## Development
 
 ```sh

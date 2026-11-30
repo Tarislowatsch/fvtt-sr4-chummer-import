@@ -8,8 +8,8 @@
     "minimum": "14",
     "verified": "14"
   },
-  "description": "Imports Chummer XML data and characters into the Shadowrun 4th Edition system.",
-  "download": "https://github.com/Tarislowatsch/fvtt-sr4-chummer-import/releases/download/v1.0.0/sr4-chummer-import.zip",
+  "description": "Imports Chummer XML data files and character exports into the Shadowrun 4th Edition system.",
+  "download": "https://github.com/Tarislowatsch/fvtt-sr4-chummer-import/releases/download/v1.0.1/sr4-chummer-import.zip",
   "esmodules": [
     "sr4-chummer-import.js"
   ],
@@ -43,5 +43,5 @@
   ],
   "title": "Shadowrun 4e - Chummer Import",
   "url": "https://github.com/Tarislowatsch/fvtt-sr4-chummer-import",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
