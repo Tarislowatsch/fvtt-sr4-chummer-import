@@ -1,0 +1,15 @@
+<div class="sr4-import-report">
+  <strong class="report-title">{{ title }}</strong>
+  {{#each groups}}
+  <div class="report-group">
+    <p><em class="report-heading">{{ heading }}</em></p>
+    <ul>
+      {{#each entries}}
+      <li class="report-entry">
+        {{#if name}}<strong>{{ name }}</strong>{{#if message}}: {{/if}}{{/if}}{{ message }}
+      </li>
+      {{/each}}
+    </ul>
+  </div>
+  {{/each}}
+</div>

@@ -1,0 +1,87 @@
+{
+  "sr4-chummer-import": {
+    "apiIncomplete": "Shadowrun 4e - Chummer Import braucht Funktionen, die die System-API {found} nicht bereitstellt: {missing}. Aktualisiere das Shadowrun-4e-System. Der Importer bleibt inaktiv.",
+    "apiUnsupported": "Shadowrun 4e - Chummer Import braucht das Shadowrun-4e-System mit System-API {required} oder einer neueren 1.x-Version (gefunden: {found}). Der Importer bleibt inaktiv.",
+    "characterImporter": {
+      "button": "Charakter importieren",
+      "createError": "Actor konnte nicht erstellt werden: {error}",
+      "hint": "Lade eine einzelne Chummer-Charakter-XML hoch, um einen neuen Charakter-Actor zu erstellen.",
+      "import": "Charakter importieren",
+      "incomplete": "„{name}“ nur teilweise importiert: Geister, Sprites und Fahrzeuge konnten nicht importiert werden. Details im Chat.",
+      "invalidItemParentSkipped": "{item} (übergeordneter Gegenstand übersprungen)",
+      "itemCount": "Gegenstände",
+      "parseError": "„{file}“ konnte nicht gelesen werden: {error}",
+      "preview": "Vorschau",
+      "problemsInChat": "Probleme: {count}, siehe Chat.",
+      "report": {
+        "ammoNotLinked": "Geladene Munition (manuell zuweisen)",
+        "critterTypeChanged": "Typ geändert – Kräfte und Fertigkeiten prüfen",
+        "invalidItem": "Ungültige Gegenstände übersprungen (Details in der Browser-Konsole)",
+        "linkFailed": "Nicht verknüpft",
+        "linkedActorFailed": "Geister, Sprites und Fahrzeuge nicht importiert",
+        "linkedStepFailed": "Import von Geistern, Sprites und Fahrzeugen abgebrochen",
+        "modsNotLinked": "Eingebaute Mods (manuell zuweisen)",
+        "ownershipFailed": "Spieler nicht als Besitzer eingetragen",
+        "syncFailed": "Nicht aktualisiert",
+        "syncStep": {
+          "create": "Neue Gegenstände",
+          "delete": "Entfernte Gegenstände",
+          "effects": "Effekte von Gegenständen",
+          "update": "Geänderte Gegenstände"
+        },
+        "title": "Import von „{name}“"
+      },
+      "skillCount": "Fertigkeiten",
+      "success": "Charakter „{name}“ importiert.",
+      "title": "Charakter-Importer",
+      "updateButton": "Aus Chummer-XML aktualisieren",
+      "updateError": "Actor konnte nicht aktualisiert werden: {error}",
+      "updateHint": "Lade eine Chummer-Charakter-XML hoch, um „{name}“ zu aktualisieren. Vorhandene Gegenstände bleiben erhalten, fehlende werden ergänzt, nicht mehr vorhandene werden entfernt.",
+      "updateSuccess": "Charakter „{name}“ aktualisiert.",
+      "updateTitle": "Charakter aktualisieren",
+      "updateTooltip": "Aus Chummer-XML aktualisieren",
+      "upload": "Charakter-XML-Datei"
+    },
+    "importer": {
+      "button": "XML importieren",
+      "colCategory": "Kategorie",
+      "colCount": "Einträge",
+      "colTarget": "Ziel-Kompendium",
+      "empty": "Noch keine Einträge — wähle eine oder mehrere XML-Dateien.",
+      "hint": "Lade eine oder mehrere XML-Statblock-Dateien hoch. Erkannte Einträge werden unten aufgelistet und in eigene Welt-Kompendien importiert.",
+      "import": "Importieren",
+      "importError": "Import fehlgeschlagen: {error}",
+      "importing": "Importiere… {percent}%",
+      "invalidItems": "{count} ungültige Einträge wurden übersprungen. Details stehen in der Browser-Konsole.",
+      "parseError": "„{file}“ konnte nicht gelesen werden: {error}",
+      "referencePackHint": "Optional. Wird als Fallback genutzt, um englische Namen über eine passende Chummer-Katalog-GUID aufzulösen, wenn keine Übersetzungsdatei hochgeladen wurde oder ein Name darin keinen Treffer hat. Muss kein englischsprachiges Kompendium sein.",
+      "referencePackLabel": "Referenz-Kompendium (optional)",
+      "referencePackLoaded": "{count} GUID-Treffer aus „{pack}“ geladen.",
+      "result": "Import abgeschlossen: {created} erstellt, {updated} aktualisiert, {skipped} übersprungen.",
+      "skipDuplicates": "Einträge überspringen, deren Name im Ziel-Kompendium bereits existiert",
+      "sourceBooks": "Quellenbücher",
+      "sourceBooksHint": "Wähle die Quellenbücher aus, die importiert werden sollen. Die Auswahl wird für zukünftige Importe gespeichert.",
+      "title": "XML-Datenimporter",
+      "translatePackButton": "Übersetzen",
+      "translationCount": "Übersetzungen geladen",
+      "translationHint": "Lade optional eine Chummer-Sprachdatei (z. B. de_data.xml) hoch, um die importierten Item-Namen zu übersetzen.",
+      "translationLangHint": "Aus dem Dateinamen erkannt. Bei Bedarf korrigieren — unter diesem Sprachcode werden die übersetzten Namen oben gespeichert. Denselben Sprachcode verwenden, den Foundry für diese Sprache nutzt (siehe Konfiguration > Sprache), z. B. de, fr, pt-BR.",
+      "translationLangLabel": "Sprachcode der Übersetzung",
+      "translationLangUnknown": "Sprachcode konnte aus „{file}“ nicht erkannt werden. Bitte manuell eingeben.",
+      "translationLoaded": "{count} Übersetzungen aus „{file}“ geladen.",
+      "translationParseError": "„{file}“ konnte nicht als Übersetzungsdatei gelesen werden: {error}. Import läuft ohne Übersetzung weiter.",
+      "translationUpload": "Übersetzungsdatei (optional)",
+      "updateExisting": "Übersetzung auf bereits importierte Items anwenden statt Duplikate zu erzeugen",
+      "updateExistingConfirm": "Bestehende Items im Ziel-Kompendium bekommen ihre Übersetzungs-Metadaten in-place aktualisiert, gematcht über Katalog-GUID oder Originalname, soweit möglich. Item-Namen werden beim Re-Import nie überschrieben. Andere Felder (Kosten, Verfügbarkeit etc.) bleiben unangetastet. Das kann nicht rückgängig gemacht werden. Fortfahren?",
+      "updateExistingHint": "Matched bestehende Items über Katalog-GUID oder Originalname, soweit möglich — findet nicht garantiert jeden bestehenden Eintrag. Es werden nur Übersetzungs-Metadaten aktualisiert, Namen und andere Felder bleiben unangetastet.",
+      "upload": "XML-Dateien"
+    },
+    "settings": {
+      "xmlImporter": {
+        "hint": "Importiert Items aus externen XML-Statblock-Dateien in Welt-Kompendien.",
+        "label": "Importer öffnen",
+        "name": "XML-Datenimporter"
+      }
+    }
+  }
+}

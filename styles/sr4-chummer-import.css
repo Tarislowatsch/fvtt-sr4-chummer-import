@@ -1,0 +1,7 @@
+.import-update-button {
+  display: flex;
+  align-items: center;
+  margin-left: 8px;
+  cursor: pointer;
+  color: var(--sr4-teal);
+}
