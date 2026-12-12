@@ -153,6 +153,13 @@ describe('toImportCharacter details', () => {
     );
   });
 
+  it('keeps the real name in the description when an alias names the actor', () => {
+    expect(
+      toImportCharacter({ ...baseCharacter, alias: 'Jenkins' }).description
+        .realName
+    ).toBe('Daryl Higgins');
+  });
+
   it('defaults essence modifiers to neutral', () => {
     expect(toImportCharacter(baseCharacter).essenceModifiers).toEqual({
       biocompatibility: '',
@@ -241,6 +248,7 @@ describe('toImportCharacter', () => {
         age: 42,
       },
       description: {
+        realName: 'Daryl Higgins',
         metatype: 'Dwarf',
         gender: 'M',
         height: '1,23m',

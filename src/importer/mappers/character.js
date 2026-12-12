@@ -182,6 +182,7 @@ export function toImportCharacter(character, essenceModifiers = {}) {
       age: parseNumber(character.age, 25),
     },
     description: {
+      realName: trimmed(character.name),
       metatype: trimmed(character.metatype) || 'Human',
       gender: trimmed(character.sex) || 'Unknown',
       height: trimmed(character.height),
