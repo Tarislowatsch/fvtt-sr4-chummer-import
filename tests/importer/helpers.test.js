@@ -400,15 +400,36 @@ describe('parsePowerList', () => {
     [{ powers: { power: 'Test Power' } }, ['Test Power']],
     [
       { powers: { power: { '#text': 'Test Gaze', select: 'x' } } },
+      ['Test Gaze (x)'],
+    ],
+    [
+      { powers: { power: { '#text': 'Test Shell', rating: '6' } } },
+      ['Test Shell (6)'],
+    ],
+    [
+      {
+        powers: { power: { '#text': 'Test Shell', select: 'x', rating: '6' } },
+      },
+      ['Test Shell (x, 6)'],
+    ],
+    [
+      { powers: { power: { '#text': 'Test Gaze', select: ' ' } } },
       ['Test Gaze'],
+    ],
+    [{ powers: { power: { '#text': ' ', select: 'x', rating: '6' } } }, []],
+    [
+      { complexforms: { complexform: { '#text': 'Test Form', rating: 'F' } } },
+      ['Test Form'],
+      'complexforms',
+      'complexform',
     ],
     [
       { powers: { power: ['Test Power', 'Test Gaze'] } },
       ['Test Power', 'Test Gaze'],
     ],
     [{ powers: { other: 'Test Power' } }, []],
-  ])('normalises %j', (record, expected) => {
-    expect(parsePowerList(record, 'powers')).toEqual(expected);
+  ])('normalises %j', (record, expected, field = 'powers', tag) => {
+    expect(parsePowerList(record, field, tag)).toEqual(expected);
   });
 });
 
